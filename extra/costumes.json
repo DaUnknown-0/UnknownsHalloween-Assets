@@ -94,79 +94,6 @@
    "hasAccent": true
   },
   {
-   "key": "vampirebat",
-   "name": "Halloween Vampire Bat",
-   "package": "extra_vampirebat_0a21d75a.hwp",
-   "size": 313785,
-   "sha256": "0a21d75a3c8e123f2827e9086e446b3a44002cc7dfa93195f5a26451c2160c6d",
-   "hidesBody": true,
-   "hasAccent": true,
-   "stillWalk": true,
-   "walkFps": 12,
-   "idleFps": 6,
-   "walkIntro": 4
-  },
-  {
-   "key": "dragonknight",
-   "name": "Halloween Dragon Knight",
-   "package": "extra_dragonknight_ff30d133.hwp",
-   "size": 2789009,
-   "sha256": "ff30d1334fb54e32cf97f62212444770ed150a4b825f7a353418d52f5bb43bba",
-   "hidesBody": true,
-   "hasAccent": true,
-   "stillWalk": true,
-   "walkFps": 12,
-   "idleFps": 6,
-   "walkIntro": 4,
-   "variantGroup": "Halloween Dragon",
-   "variantLabel": "Knight"
-  },
-  {
-   "key": "emberdragon",
-   "name": "Halloween Ember Dragon",
-   "package": "extra_emberdragon_a5e1cd9a.hwp",
-   "size": 2925190,
-   "sha256": "a5e1cd9a13a3dc990462f071934371bf9130b7d5b10c64999e62d4c23b1a3f0b",
-   "hidesBody": true,
-   "hasAccent": true,
-   "stillWalk": true,
-   "walkFps": 12,
-   "idleFps": 6,
-   "walkIntro": 4,
-   "variantGroup": "Halloween Dragon",
-   "variantLabel": "Ember"
-  },
-  {
-   "key": "ironhorndragon",
-   "name": "Halloween Ironhorn Dragon",
-   "package": "extra_ironhorndragon_12e7ae2f.hwp",
-   "size": 2690349,
-   "sha256": "12e7ae2f080fd6f895384e87c9ca7474f52ae36c018c4696a46a05df0f40ea2f",
-   "hidesBody": true,
-   "hasAccent": true,
-   "stillWalk": true,
-   "walkFps": 12,
-   "idleFps": 6,
-   "walkIntro": 4,
-   "variantGroup": "Halloween Dragon",
-   "variantLabel": "Ironhorn"
-  },
-  {
-   "key": "serpentdragon",
-   "name": "Halloween Serpent Dragon",
-   "package": "extra_serpentdragon_7d78a486.hwp",
-   "size": 2537314,
-   "sha256": "7d78a4861d8a32ddc78fe38385830dac8ab5924230177def4665d5672be62c81",
-   "hidesBody": true,
-   "hasAccent": true,
-   "stillWalk": true,
-   "walkFps": 12,
-   "idleFps": 6,
-   "walkIntro": 4,
-   "variantGroup": "Halloween Dragon",
-   "variantLabel": "Serpent"
-  },
-  {
    "key": "hornedowl",
    "name": "Halloween Horned Owl",
    "package": "extra_hornedowl_6d767383.hwp",
@@ -225,6 +152,196 @@
    "walkIntro": 4,
    "variantGroup": "Halloween Owl",
    "variantLabel": "Night"
+  },
+  {
+   "key": "dragonknight",
+   "name": "Halloween Dragon Knight",
+   "hidesBody": true,
+   "hasAccent": true,
+   "stillWalk": true,
+   "walkFps": 12,
+   "idleFps": 6,
+   "walkIntro": 4,
+   "variantGroup": "Halloween Dragon",
+   "variantLabel": "Knight",
+   "kill": {
+    "frames": 46,
+    "flashes": [
+     14,
+     20
+    ],
+    "hold": 0.0,
+    "killerLayers": true
+   },
+   "package": "extra_dragonknight_710144bf.hwp",
+   "size": 8870645,
+   "sha256": "710144bf52ac9938b2726d379c6c284143a5722c1f8ec4d140ae2632195b64dc"
+  },
+  {
+   "key": "emberdragon",
+   "name": "Halloween Ember Dragon",
+   "hidesBody": true,
+   "hasAccent": true,
+   "stillWalk": true,
+   "walkFps": 12,
+   "idleFps": 6,
+   "walkIntro": 4,
+   "variantGroup": "Halloween Dragon",
+   "variantLabel": "Ember",
+   "kill": {
+    "frames": 56,
+    "flashes": [
+     22,
+     44
+    ],
+    "hold": 0.0,
+    "killerLayers": true
+   },
+   "package": "extra_emberdragon_1ce35bc6.hwp",
+   "size": 9452798,
+   "sha256": "1ce35bc6e62899c327e0d55a6c374b12117f0e3ff860d87f6580a8eaaa2da705"
+  },
+  {
+   "key": "ironhorndragon",
+   "name": "Halloween Ironhorn Dragon",
+   "hidesBody": true,
+   "hasAccent": true,
+   "stillWalk": true,
+   "walkFps": 12,
+   "idleFps": 6,
+   "walkIntro": 4,
+   "variantGroup": "Halloween Dragon",
+   "variantLabel": "Ironhorn",
+   "kill": {
+    "frames": 60,
+    "flashes": [
+     25,
+     45
+    ],
+    "hold": 0.0,
+    "killerLayers": true
+   },
+   "package": "extra_ironhorndragon_3cee5060.hwp",
+   "size": 9494475,
+   "sha256": "3cee50600df94318c1792a7c1825d335d6e2d094c4ab22818f599122a11804c6"
+  },
+  {
+   "key": "serpentdragon",
+   "name": "Halloween Serpent Dragon",
+   "hidesBody": true,
+   "hasAccent": true,
+   "stillWalk": true,
+   "walkFps": 12,
+   "idleFps": 6,
+   "walkIntro": 4,
+   "variantGroup": "Halloween Dragon",
+   "variantLabel": "Serpent",
+   "kill": {
+    "frames": 46,
+    "flashes": [
+     17,
+     22
+    ],
+    "hold": 0.0,
+    "killerLayers": true
+   },
+   "package": "extra_serpentdragon_150fa0e0.hwp",
+   "size": 8416732,
+   "sha256": "150fa0e09462469066384f8d9f0be7ead148441ae601650ed5b6e88abab42f46"
+  },
+  {
+   "key": "vampirebat",
+   "name": "Halloween Vampire Bat",
+   "hidesBody": true,
+   "hasAccent": true,
+   "stillWalk": true,
+   "walkFps": 12,
+   "idleFps": 6,
+   "walkIntro": 4,
+   "kill": {
+    "frames": 56,
+    "flashes": [
+     24,
+     44
+    ],
+    "hold": 0,
+    "killerLayers": true
+   },
+   "package": "extra_vampirebat_c4af73b5.hwp",
+   "size": 6301177,
+   "sha256": "c4af73b522083e21a17ffac3a3b353ce7a0b5aefdea0634f1db77d28804cd5a8"
+  },
+  {
+   "key": "feelingcutebluecat",
+   "name": "Feeling Cute Blue Cat",
+   "forHat": "hat_Feeling_Cute_Blue_Cat",
+   "minVersion": "1.1.4.2",
+   "kill": {
+    "frames": 46,
+    "flashes": [
+     18,
+     31
+    ],
+    "hold": 0,
+    "killerLayers": true
+   },
+   "package": "extra_feelingcutebluecat_082c7e1d.hwp",
+   "size": 2954477,
+   "sha256": "082c7e1d028022beddd11793b421321b7d20616feaf8ecb5a8a6a95e23c217f5"
+  },
+  {
+   "key": "feelingcutepawprintcat",
+   "name": "Feeling Cute Pawprint Cat",
+   "forHat": "hat_Feeling_Cute_Pawprint_Cat",
+   "minVersion": "1.1.4.2",
+   "kill": {
+    "frames": 62,
+    "flashes": [
+     25,
+     33
+    ],
+    "hold": 0,
+    "killerLayers": true
+   },
+   "package": "extra_feelingcutepawprintcat_3e164842.hwp",
+   "size": 4208346,
+   "sha256": "3e164842137c9c5ded8a133721a2052fda580d81a3f99528dcbe2b5ebb792d96"
+  },
+  {
+   "key": "feelingcuteoverallscat",
+   "name": "Feeling Cute Overalls Cat",
+   "forHat": "hat_Feeling_Cute_Overalls_Cat",
+   "minVersion": "1.1.4.2",
+   "kill": {
+    "frames": 48,
+    "flashes": [
+     22,
+     36
+    ],
+    "hold": 0.5,
+    "killerLayers": true
+   },
+   "package": "extra_feelingcuteoverallscat_55963532.hwp",
+   "size": 3727574,
+   "sha256": "55963532b6ab98309c802e4a7cce123365fe6bbbf2319511ed1924948d6aafe8"
+  },
+  {
+   "key": "theunknown",
+   "name": "The Unknown",
+   "forHat": "hat_The_Unknown",
+   "minVersion": "1.1.4.2",
+   "kill": {
+    "frames": 58,
+    "flashes": [
+     19,
+     30
+    ],
+    "hold": 0,
+    "killerLayers": true
+   },
+   "package": "extra_theunknown_a9c9e8d8.hwp",
+   "size": 5148768,
+   "sha256": "a9c9e8d8467f2b2fe52d1d543e58717de4561670bbdc47d2c2b0424ac04fb6d2"
   }
  ]
 }
