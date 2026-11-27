@@ -1,5 +1,5 @@
 {
- "tag": "v40",
+ "tag": "v41",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -9,8 +9,8 @@
   },
   {
    "name": "cine_villa.hwp",
-   "size": 89494758,
-   "sha256": "cc6eaa018a4a5905f8e05e7aeb70eedb5e8d138e74e93db48f7eb35b3615e221",
+   "size": 89487275,
+   "sha256": "85b97f53b858696e7d3ea1b8a90db0f3be25722ab96321c5fdb0426b2b399e6b",
    "files": 1712
   },
   {
@@ -27,98 +27,128 @@
   },
   {
    "name": "hats_hk_angel.hwp",
-   "size": 17866632,
-   "sha256": "5516ddc9363c6bebaae86004aa08e99c94ae8962b06c13ef22718cf63cecbce2",
+   "size": 11162500,
+   "sha256": "1ee778c8aa81abdf0fe05bc0fb44279792fe9018d829bf770063d15baf3a2ea1",
    "files": 960
   },
   {
    "name": "hats_hk_demon.hwp",
-   "size": 8094124,
-   "sha256": "ff26696f32878e38bb6f2cc015fad1de3d949bbf0dbe1e428d0ac4ae05310767",
+   "size": 8051659,
+   "sha256": "8f3b2a145216b0c9a736c14de9befbf0fe7f97e87ad6f06e402bdf9afeaad818",
    "files": 240
   },
   {
    "name": "hats_hk_freddy.hwp",
-   "size": 5531292,
-   "sha256": "8cfc6ec46ecfc953ade429ce67431bcf13655dd5203e57ba0ea3a398d3d31fc8",
+   "size": 5372916,
+   "sha256": "ee5484d4589f66e13689ee95f9557d62a817fe9c3592fc7e371403b2b644202d",
    "files": 230
   },
   {
    "name": "hats_hk_ghostface.hwp",
-   "size": 1954779,
-   "sha256": "3173148310db2ba5e51da52221dff577f0a1eabadfe37f0225e3079d64531756",
+   "size": 1677917,
+   "sha256": "ba022c594250d8663b063807abdaa528e7261ff38ace3795a3a3368d53b138d3",
    "files": 330
   },
   {
    "name": "hats_hk_jason.hwp",
-   "size": 4724837,
-   "sha256": "8c7e97dae61f02c5b84fc229924035b8e7bb2333e2b80250cfc23fae722161a0",
+   "size": 4714688,
+   "sha256": "70d28c6b00ac7d65cf7cf7f586931784ea6580be4395c33dee8ca39d8a019c3f",
    "files": 230
   },
   {
    "name": "hats_hk_jasonlift.hwp",
-   "size": 5529007,
-   "sha256": "5b089b398e63c9da0b2fba1867a5172b29087e48deb556e2aa310cc50f6e945b",
+   "size": 5408223,
+   "sha256": "e01c4bbfa7ee4d56212127aa68ad7995482064f62842b998888088a40faf1595",
    "files": 300
   },
   {
    "name": "hats_hk_medusa.hwp",
-   "size": 7159665,
-   "sha256": "85c0710f9a1ede7ab43e92396c62f397d22e86f09d49c1d2f56c394c14aa6801",
+   "size": 7098080,
+   "sha256": "051e3a22e3397b1ea0cbc00003f7cad7523ddb48871a60b6a7e0085de55a8858",
    "files": 280
   },
   {
    "name": "hats_hk_predator.hwp",
-   "size": 7124570,
-   "sha256": "47986c3a6167703bafae0ecc029a850001284720a4843e1fbb74caebf5b3ad14",
+   "size": 6939857,
+   "sha256": "882ebc6bd3a563ff499300bf41c69b200944deca0417f275629e166403ff478a",
    "files": 310
   },
   {
    "name": "hats_hk_pumpkin.hwp",
-   "size": 5851565,
-   "sha256": "4bab8fb3727232c2122d3ec6dd6c0ea9eecc7cc8070fe302da8dcc3ad5f8e0db",
+   "size": 5690061,
+   "sha256": "6737dd63a41d260ff638dc13cc382c026b10a888431b17b4f9f5d1f4ca89c6d9",
    "files": 280
   },
   {
    "name": "hats_hk_reaper.hwp",
-   "size": 5869609,
-   "sha256": "1778e6921e87a3b936703529268d68c3edda92e66dd5db5308df071419cdb05b",
+   "size": 5610128,
+   "sha256": "db38cc2ceb5df319f8b78e095a4b4aa8ead983d12b8221c6c950698d7b33eee9",
    "files": 290
   },
   {
    "name": "hats_hk_sadako.hwp",
-   "size": 9834445,
-   "sha256": "ed1344538ac22b3b9b84f53febcb034861fbcf8b23d3aad2d429d9e78ce754e7",
+   "size": 9700201,
+   "sha256": "b63a764f27a19ff4b6895192c730b31d65c2e64bde5de36bdae7dd470e1446e9",
    "files": 310
   },
   {
    "name": "hats_hk_spider.hwp",
-   "size": 3440772,
-   "sha256": "9732d475e2fcb8d9027cdd201c3bb65862817026bd35eb67012f401f66a7b2fd",
+   "size": 3157700,
+   "sha256": "cb5f1fffbde08e5f098be3d2ff2eb84b02f9113c3b530ead0f4956e7755d37f2",
    "files": 704
   },
   {
+   "name": "hats_hk_summon_baal.hwp",
+   "size": 24637246,
+   "sha256": "4d9aa70360063c44f2ef5ad956b332a854aff002d0db96b588efff11006805c5",
+   "files": 720
+  },
+  {
+   "name": "hats_hk_summon_cthulhu.hwp",
+   "size": 22311748,
+   "sha256": "91cedea31e84f75135f0a0f5da4432e927bc993e265e3e3647c21d0b4e437b7c",
+   "files": 720
+  },
+  {
+   "name": "hats_hk_summon_diablo.hwp",
+   "size": 21940187,
+   "sha256": "700a3af61e4e69dd772432aef3f3a9933dc70f8423fbbe0efcaa0bd07b9b3ef4",
+   "files": 720
+  },
+  {
+   "name": "hats_hk_summon_ghost.hwp",
+   "size": 12799856,
+   "sha256": "447602ba94b1c1ff03548b3e6ec5d709edb6898948878e45316e35acba1cc8f4",
+   "files": 720
+  },
+  {
+   "name": "hats_hk_summon_mephisto.hwp",
+   "size": 28165381,
+   "sha256": "9ee13c254307144cebd784d06c1c000f45be57464ef3ce0f4e61669426bd2ed4",
+   "files": 720
+  },
+  {
    "name": "hats_hk_thing.hwp",
-   "size": 3024254,
-   "sha256": "54dc80b972ce46acf44354743c9875f3f17f40a86c696236891bbbb59513a908",
+   "size": 2988406,
+   "sha256": "338f264383152b3aed7271678a20602614055f99a3981d9761b17b75c6be98d7",
    "files": 300
   },
   {
    "name": "hats_hk_vampire.hwp",
-   "size": 1974351,
-   "sha256": "29c7a281c3cabd4c9a1548efdde305fcba5b86f373175a4049635b1ed34db0cb",
+   "size": 1766094,
+   "sha256": "78eb693c625d59d9b60384b9e4ad7332ad82db7ecf72db6aa7f2f3966621fc38",
    "files": 280
   },
   {
    "name": "hats_hk_xeno.hwp",
-   "size": 1933956,
-   "sha256": "3131a64e445a8944b1e74fcc6c13df7f74eeb8fb47e3c730f775660764d9c3a0",
+   "size": 1915457,
+   "sha256": "4d59a1f0819319fb20882d747a2a3be9a6860f0f93704df87c6e99f2cb0e87bc",
    "files": 230
   },
   {
    "name": "hats_hk_xenobite.hwp",
-   "size": 5726845,
-   "sha256": "a5162460d932bc6def18a715ebe7ba5e6d65d43dd419a6ec10add3bf4caa569b",
+   "size": 5636561,
+   "sha256": "b41c2fe26c47685c9395a21027d2747b6a9e80cddf7bac4f4f95a0fa3652a097",
    "files": 230
   },
   {
@@ -135,26 +165,26 @@
   },
   {
    "name": "hats_hw_bvb.hwp",
-   "size": 1193543,
-   "sha256": "9bb75fd36c58fb4ffc0dee4b2b0ca7011f035da78fdaaf265b2c1182b270e1f0",
+   "size": 1171248,
+   "sha256": "a01c90aac825ac20eaa9f52d99f1252638804f071af944c80422af8fc40b2ad4",
    "files": 58
   },
   {
    "name": "hats_hw_castiel.hwp",
-   "size": 2220947,
-   "sha256": "aa1ddf2dfc792ac1b5ffc3cde7c2142ec894f667ea07e91dfcf500d22c99f580",
+   "size": 1371259,
+   "sha256": "bf5c03a942e6d28cb8e0e26bb1cd18fce878be6e3f3de5da9a213df5bbc21e1b",
    "files": 30
   },
   {
    "name": "hats_hw_corpse.hwp",
-   "size": 116257,
-   "sha256": "6fdd2659d9d9785980bd9e43eefcc2ce8b0009a7259c25edad52207311b20cea",
+   "size": 88105,
+   "sha256": "2a02e8f36080654d0c976061cf1fcbd548d4b3ff4e5b2d2d28231839c1af98fc",
    "files": 13
   },
   {
    "name": "hats_hw_dean.hwp",
-   "size": 2121063,
-   "sha256": "f801a1b29d49fa3f4e25498866841451917b793dc216ac243978b133c11fae4b",
+   "size": 1345147,
+   "sha256": "29e2243182426550f8f7c17c812bc36d8d844e280268d7d9af34da9677dfd131",
    "files": 30
   },
   {
@@ -177,26 +207,26 @@
   },
   {
    "name": "hats_hw_medusa.hwp",
-   "size": 3180496,
-   "sha256": "e512b7c0c0565bdb3633d39a31398ebd8b1e8b98a64d87e6d8c04dad17f649fc",
+   "size": 1412251,
+   "sha256": "6de8a1749446cc62765d96633de1e340d1fa9e13197b8b714ab426489fec5ca2",
    "files": 30
   },
   {
    "name": "hats_hw_predator.hwp",
-   "size": 2354688,
-   "sha256": "d153a4d8cb5ed36f4357eb2155daf684f9d555b6ed1d0fab5e0511ff9a5b212a",
+   "size": 2332864,
+   "sha256": "e86199cd5ae6651d695fe89c0b5d98e5eff1cf1329ed9fe4802a72f375fbdac2",
    "files": 58
   },
   {
    "name": "hats_hw_pumpkin.hwp",
-   "size": 1333712,
-   "sha256": "48e7445f0f9bb8640e112cea252200d34ce61ae696df2ae24bbb53c55d73902e",
+   "size": 1324949,
+   "sha256": "b530009d0b9b8e9d829928f37215fc48481355098f59dcf8c8d487302c49b318",
    "files": 58
   },
   {
    "name": "hats_hw_reaper.hwp",
-   "size": 2862246,
-   "sha256": "a9caa6bde9947658583aeb62b76a76da7d298782802285396b0cee9ce57cf36d",
+   "size": 1242257,
+   "sha256": "3900d26ab4ded488cf0fcf40e5fdf0816523672420ac9bdbf6898c8ca3731576",
    "files": 30
   },
   {
@@ -207,20 +237,20 @@
   },
   {
    "name": "hats_hw_sam.hwp",
-   "size": 2387113,
-   "sha256": "c39b9edb2a5febf0ec49a7445ca490a0d039843bdd6b3caa3b6bb7aa71b4a13b",
+   "size": 1521996,
+   "sha256": "f57257efef54fd8fc11e7b63c643bf3c50db17dd5ae9aeeb9677048dda756af2",
    "files": 30
   },
   {
    "name": "hats_hw_spider.hwp",
-   "size": 4047640,
-   "sha256": "bb843778ec9e0a0ba70568ecb8a43b92b871b42bcd3a5af701993a959511a2c9",
+   "size": 3972125,
+   "sha256": "85e4ca7f1e27c1f0f96821ace003107665cdb8d932907e21182c3dc326780f43",
    "files": 114
   },
   {
    "name": "hats_hw_thing.hwp",
-   "size": 1700447,
-   "sha256": "0a9eaf223da516c0444d1453f2d3057a6d025202c80185b111d5b39aa0677f25",
+   "size": 1641460,
+   "sha256": "0e24b9b79014d689fbcbb476babeeb6000c0ed176b06fce14cdc913617bf5977",
    "files": 58
   },
   {
@@ -237,8 +267,8 @@
   },
   {
    "name": "hats_hw_xenomorph.hwp",
-   "size": 2332926,
-   "sha256": "4dda2a0e893282a9a9089a026cd1b817c6901e0a1356aea8dd99438a90ca5417",
+   "size": 2299820,
+   "sha256": "f6e3550cc9ef41cbe4d30eb5652831d04f65249a7795fbe44b375711580bb42d",
    "files": 58
   },
   {
