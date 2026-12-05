@@ -1,5 +1,5 @@
 {
- "tag": "v41",
+ "tag": "v42",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -21,9 +21,9 @@
   },
   {
    "name": "graveyard_map.hwp",
-   "size": 20573122,
-   "sha256": "55087f7cbc73c88efca3831f9858af4bf2b72b7706694d5d62192a7bd9be4591",
-   "files": 118
+   "size": 20620794,
+   "sha256": "eec46238b438fdc5df86110d2cb25ab49c737cc3b7de189d422ed67787058d3f",
+   "files": 119
   },
   {
    "name": "hats_hk_angel.hwp",
