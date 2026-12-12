@@ -1,5 +1,5 @@
 {
- "tag": "v42",
+ "tag": "v43",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -18,6 +18,12 @@
    "size": 5219008,
    "sha256": "1f3fccabc9110d8545d4cda423f7c23055e99f7893b3248c85e1b7e979443893",
    "files": 28
+  },
+  {
+   "name": "graveyard_extras.hwp",
+   "size": 2798275,
+   "sha256": "198257696d3930b8d723cf619e9e1bbd2826f282f0c91d007743a5d2b80e276e",
+   "files": 35
   },
   {
    "name": "graveyard_map.hwp",
@@ -272,16 +278,40 @@
    "files": 58
   },
   {
+   "name": "hw2026_art.hwp",
+   "size": 3969378,
+   "sha256": "fb7c018a074682e30a5a45f740d67c82b88d86978d04f8818aa371e543c9c28d",
+   "files": 102
+  },
+  {
+   "name": "hw2026_music.hwp",
+   "size": 3772636,
+   "sha256": "23d36e4680fc375b2d73b417d7b6d79af0d049c6dc433281ab6ef3f6b4a43432",
+   "files": 4
+  },
+  {
+   "name": "treats.hwp",
+   "size": 685533,
+   "sha256": "4d976a27cb312040938a5c64060f3cc5540eaded8a7a2333b28ed24640051757",
+   "files": 34
+  },
+  {
    "name": "villa_eject.hwp",
    "size": 3962135,
    "sha256": "bbfcf687e6c3f242c038ef7bc79562cbef0510f440a13228a6586057e76a34ab",
    "files": 41
   },
   {
+   "name": "villa_extras.hwp",
+   "size": 8683742,
+   "sha256": "16c5affb502e68c06d32d351f1b204cb450375f4795f58d5091fd1758276cef9",
+   "files": 21
+  },
+  {
    "name": "villa_map.hwp",
-   "size": 31393846,
-   "sha256": "66b5ec47d6cf21f616c81dd7cc894239b6644d418aaf09b555d6102a3f91b0d6",
-   "files": 203
+   "size": 39722659,
+   "sha256": "79eddbc2cd216be1c0bf3389362f64c4eedac365767342474e0559cf828e3505",
+   "files": 394
   }
  ]
 }
