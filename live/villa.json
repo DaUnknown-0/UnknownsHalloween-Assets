@@ -1,0 +1,122 @@
+{
+ "format": 1,
+ "note": "Kartenpruefung 20.12.2026, gilt fuer Hollowmere gross und klein (ein Kartenschluessel). HL-1: Sperre des Buffettischs (nur gross) auf die Tischbeine, flach: 0,55..2,55 / -14,95..-14,65. HL-7: Kohlenhaufen -11,60..-10,20. HL-4: Teleskop nur um die Stativbeine. HL-6: Fussflaechen FuelEngine, Calibrate und Benzinkanister enden am gezeichneten Fuss (wie Hollowmere Winter). HS-1/HS-2 (nur klein, die Konsolen gibt es gross nicht): Fussflaeche der beiden Generatoren. Schraeg geht live nicht: eine Glas-Form traefe die grosse Villa an derselben Stelle auf leerem Boden, die schraege Form steht in HollowmereMap.cs fuer den naechsten Build.",
+ "add": {
+  "glass": [
+   [
+    [
+     2.55,
+     -14.65
+    ],
+    [
+     2.55,
+     -14.95
+    ],
+    [
+     0.55,
+     -14.95
+    ],
+    [
+     0.55,
+     -14.65
+    ]
+   ],
+   [
+    [
+     -10.2,
+     1.4
+    ],
+    [
+     -10.2,
+     0.4
+    ],
+    [
+     -11.6,
+     0.4
+    ],
+    [
+     -11.6,
+     1.4
+    ]
+   ]
+  ],
+  "consoleFootprints": {
+   "Nav/StabilizeSteeringConsole/0": [
+    -0.6,
+    -0.58,
+    0.55,
+    0.05
+   ],
+   "UpperEngine/FuelEngineConsole/0": [
+    -0.33,
+    -0.3,
+    0.19,
+    0.53
+   ],
+   "Electrical/CalibrateConsole/0": [
+    -0.31,
+    -0.23,
+    0.53,
+    0.38
+   ],
+   "Storage/gasCanConsole/0": [
+    -0.44,
+    -0.26,
+    0.45,
+    0.34
+   ],
+   "LowerEngine/AlignEngineConsole/1": [
+    -0.48,
+    -0.17,
+    0.42,
+    0.3
+   ],
+   "UpperEngine/AlignEngineConsole/0": [
+    -0.48,
+    -0.14,
+    0.42,
+    0.45
+   ]
+  }
+ },
+ "remove": {
+  "glass": [
+   [
+    [
+     2.45,
+     -15.0
+    ],
+    [
+     2.45,
+     -15.45
+    ],
+    [
+     0.65,
+     -15.45
+    ],
+    [
+     0.65,
+     -15.0
+    ]
+   ],
+   [
+    [
+     -10.0,
+     1.4
+    ],
+    [
+     -10.0,
+     0.4
+    ],
+    [
+     -11.8,
+     0.4
+    ],
+    [
+     -11.8,
+     1.4
+    ]
+   ]
+  ]
+ }
+}
