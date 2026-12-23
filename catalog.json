@@ -1,5 +1,5 @@
 {
- "tag": "v43",
+ "tag": "v44",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -9,8 +9,8 @@
   },
   {
    "name": "cine_villa.hwp",
-   "size": 89487275,
-   "sha256": "85b97f53b858696e7d3ea1b8a90db0f3be25722ab96321c5fdb0426b2b399e6b",
+   "size": 63435223,
+   "sha256": "b60da93baea4527af93c0180a56ad39af545d1b90bd42c14514a66727e7c4b6b",
    "files": 1712
   },
   {
@@ -105,32 +105,32 @@
   },
   {
    "name": "hats_hk_summon_baal.hwp",
-   "size": 24637246,
-   "sha256": "4d9aa70360063c44f2ef5ad956b332a854aff002d0db96b588efff11006805c5",
+   "size": 14202617,
+   "sha256": "90f36322a71a2390b18136c0b6309db3c8c91a2dcae64214c7af8fbeb326de49",
    "files": 720
   },
   {
    "name": "hats_hk_summon_cthulhu.hwp",
-   "size": 22311748,
-   "sha256": "91cedea31e84f75135f0a0f5da4432e927bc993e265e3e3647c21d0b4e437b7c",
+   "size": 13353125,
+   "sha256": "b6b0f185084216ad28d5a144e111575296273047f6d412bd55c83057e527d5cc",
    "files": 720
   },
   {
    "name": "hats_hk_summon_diablo.hwp",
-   "size": 21940187,
-   "sha256": "700a3af61e4e69dd772432aef3f3a9933dc70f8423fbbe0efcaa0bd07b9b3ef4",
+   "size": 16275927,
+   "sha256": "a78f976c0d88d755e0c22d4e97b2d2fae92a5b917424686486c6e3c2ddace9a6",
    "files": 720
   },
   {
    "name": "hats_hk_summon_ghost.hwp",
-   "size": 12799856,
-   "sha256": "447602ba94b1c1ff03548b3e6ec5d709edb6898948878e45316e35acba1cc8f4",
+   "size": 11743320,
+   "sha256": "cb4a7a170514c41282bef3d88edda23e4e5e51c1c43a05111e1f6da7cce43355",
    "files": 720
   },
   {
    "name": "hats_hk_summon_mephisto.hwp",
-   "size": 28165381,
-   "sha256": "9ee13c254307144cebd784d06c1c000f45be57464ef3ce0f4e61669426bd2ed4",
+   "size": 13218517,
+   "sha256": "a50ec9f845fa1f93583472ac7c10f9973a5baf7d3456abcf2a7fad566809f21d",
    "files": 720
   },
   {
