@@ -1,5 +1,5 @@
 {
- "tag": "v45",
+ "tag": "v46",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -12,6 +12,54 @@
    "size": 65713655,
    "sha256": "8d7df4a48adbd4dd8f26674164ce70c0762230eb6ead747126578702618191a1",
    "files": 1712
+  },
+  {
+   "name": "fig_baal.hwp",
+   "size": 6469871,
+   "sha256": "20b863401198f1d6c989543436cc823e8f5dedbb72220f2e52270008c8c8cf4d",
+   "files": 98
+  },
+  {
+   "name": "fig_bobby.hwp",
+   "size": 3459473,
+   "sha256": "65639fc27611eea3b0365b756127a42b17b6c9db422e850ce4b513a40d80330d",
+   "files": 89
+  },
+  {
+   "name": "fig_castiel.hwp",
+   "size": 4893682,
+   "sha256": "601152b5db6bccc7b58ba8c28380615ffdf68fe3e57e8fecb15d48dd241da1d0",
+   "files": 83
+  },
+  {
+   "name": "fig_cthulhu.hwp",
+   "size": 6709364,
+   "sha256": "a93a9dd270c68ae37df18d30b7f74f138256c19762663e015fa78214ce5ee94f",
+   "files": 79
+  },
+  {
+   "name": "fig_diablo.hwp",
+   "size": 6372414,
+   "sha256": "6f7cfe59f38f1895ef949426e9555c1a0e9c303d40f6b9f04907e040272c4b86",
+   "files": 94
+  },
+  {
+   "name": "fig_ghost.hwp",
+   "size": 1907377,
+   "sha256": "45e021f02cbff4d9e172a8fa9ddf04f0276db4e82163ec2e4d3076a3866ac7a9",
+   "files": 69
+  },
+  {
+   "name": "fig_mephisto.hwp",
+   "size": 4715709,
+   "sha256": "8eee9aff3cfef16fd956169feb84f045f0383c1b746f10423ef44aac789dd815",
+   "files": 100
+  },
+  {
+   "name": "fig_tyrael.hwp",
+   "size": 5398291,
+   "sha256": "5f04789815af4d5be4a772616361d5eeec0111a3bb7476fa3cf2adecd6151d7f",
+   "files": 83
   },
   {
    "name": "graveyard_eject.hwp",
@@ -288,6 +336,12 @@
    "size": 3772636,
    "sha256": "23d36e4680fc375b2d73b417d7b6d79af0d049c6dc433281ab6ef3f6b4a43432",
    "files": 4
+  },
+  {
+   "name": "sfx.hwp",
+   "size": 850896,
+   "sha256": "b56a0737b6e9653cc7f5669b5974683fcca41192e08da5ddb15f368714c46890",
+   "files": 33
   },
   {
    "name": "treats.hwp",
