@@ -1,5 +1,5 @@
 {
- "tag": "v50",
+ "tag": "v51",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -81,9 +81,9 @@
   },
   {
    "name": "hats_hk_angel.hwp",
-   "size": 22940448,
-   "sha256": "eda4f843bf4a681f35624b16bfbfa19f15d9407eebd2846f5e10dcae9d50443b",
-   "files": 960
+   "size": 48130181,
+   "sha256": "ed20669fb229bfe478fb914cca021f951fec8f37395947b848835c182c294543",
+   "files": 1800
   },
   {
    "name": "hats_hk_demon.hwp",
@@ -315,8 +315,8 @@
   },
   {
    "name": "hats_hw_weepingangel.hwp",
-   "size": 3243751,
-   "sha256": "67294ac06750e024c395cca097e89b6eabf6ebca30e60d365eaaaf26d07d6f7a",
+   "size": 4783763,
+   "sha256": "6195fe2a94bcf594b85f56f88fe5faa95234a869dd60cc37cfa27be83fb57bd0",
    "files": 66
   },
   {
@@ -363,9 +363,9 @@
   },
   {
    "name": "villa_map.hwp",
-   "size": 31829960,
-   "sha256": "397f2e397302cdf77a52926f5369d14943a1392a22b4fa0e2198744428575843",
-   "files": 394
+   "size": 33363223,
+   "sha256": "a37e17d0b88417d891c9fd69ed71bf8fb228e02697e4ad6cc43783f69b09119a",
+   "files": 420
   }
  ]
 }
