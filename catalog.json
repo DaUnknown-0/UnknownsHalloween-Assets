@@ -1,11 +1,11 @@
 {
- "tag": "v47",
+ "tag": "v48",
  "files": [
   {
    "name": "candy_eject.hwp",
-   "size": 1517058,
-   "sha256": "b3e789af533afae4211d747c13f9711efc300164e7242229ab6f21340233bfa1",
-   "files": 19
+   "size": 1570912,
+   "sha256": "46c4361cd78c8d445b2e6cf651ee044874de3252fe58e21d9f25780c1f9a7f60",
+   "files": 25
   },
   {
    "name": "cine_villa.hwp",
@@ -63,9 +63,9 @@
   },
   {
    "name": "graveyard_eject.hwp",
-   "size": 5219008,
-   "sha256": "1f3fccabc9110d8545d4cda423f7c23055e99f7893b3248c85e1b7e979443893",
-   "files": 28
+   "size": 2966455,
+   "sha256": "e400fa4dc4db7503ba318b00ce868eba0376657da612fcee0dd924b0170bf4a9",
+   "files": 38
   },
   {
    "name": "graveyard_extras.hwp",
@@ -75,8 +75,8 @@
   },
   {
    "name": "graveyard_map.hwp",
-   "size": 16352135,
-   "sha256": "682f0b76f47e766d56e9b39229d78de880d2bc597cfacf4fa15fab3a7b7b3b9b",
+   "size": 16343564,
+   "sha256": "4a69665566a2818d4382e764b87b3d4c10124bb754b26996f742009ddf86b8dc",
    "files": 119
   },
   {
@@ -261,8 +261,8 @@
   },
   {
    "name": "hats_hw_medusa.hwp",
-   "size": 1412251,
-   "sha256": "6de8a1749446cc62765d96633de1e340d1fa9e13197b8b714ab426489fec5ca2",
+   "size": 3182469,
+   "sha256": "692c6aedab03fe792c0b98231d3b29c6af0344014ebd4b275765a03b0321c118",
    "files": 30
   },
   {
@@ -279,8 +279,8 @@
   },
   {
    "name": "hats_hw_reaper.hwp",
-   "size": 1242257,
-   "sha256": "3900d26ab4ded488cf0fcf40e5fdf0816523672420ac9bdbf6898c8ca3731576",
+   "size": 2808364,
+   "sha256": "699ab7ec03574f4b5c346edc88eb35d8ccff0c1bdf0ffe8a9c53e45adb26ae7e",
    "files": 30
   },
   {
@@ -327,8 +327,8 @@
   },
   {
    "name": "hw2026_art.hwp",
-   "size": 3969378,
-   "sha256": "fb7c018a074682e30a5a45f740d67c82b88d86978d04f8818aa371e543c9c28d",
+   "size": 5410276,
+   "sha256": "72450b1555ba1b43515a9941e17f9ee231513ef469f183ed15cbb4be85b8d3a1",
    "files": 102
   },
   {
@@ -351,9 +351,9 @@
   },
   {
    "name": "villa_eject.hwp",
-   "size": 3962135,
-   "sha256": "bbfcf687e6c3f242c038ef7bc79562cbef0510f440a13228a6586057e76a34ab",
-   "files": 41
+   "size": 2646188,
+   "sha256": "3c9a90ce1c3ed6ddf8ce03f3b271338a438c73ec7072631ac288d8879a8af440",
+   "files": 54
   },
   {
    "name": "villa_extras.hwp",
@@ -363,8 +363,8 @@
   },
   {
    "name": "villa_map.hwp",
-   "size": 39722659,
-   "sha256": "79eddbc2cd216be1c0bf3389362f64c4eedac365767342474e0559cf828e3505",
+   "size": 31829960,
+   "sha256": "397f2e397302cdf77a52926f5369d14943a1392a22b4fa0e2198744428575843",
    "files": 394
   }
  ]
