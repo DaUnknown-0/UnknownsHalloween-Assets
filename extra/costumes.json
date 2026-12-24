@@ -173,9 +173,9 @@
     "hold": 0.0,
     "killerLayers": true
    },
-   "package": "extra_dragonknight_710144bf.hwp",
-   "size": 8870645,
-   "sha256": "710144bf52ac9938b2726d379c6c284143a5722c1f8ec4d140ae2632195b64dc"
+   "package": "extra_dragonknight_e2add1fe.hwp",
+   "size": 6811665,
+   "sha256": "e2add1feca790dc059882240cd48b27beec8c06b98e133d57c20b078732aaf4d"
   },
   {
    "key": "emberdragon",
@@ -197,9 +197,9 @@
     "hold": 0.0,
     "killerLayers": true
    },
-   "package": "extra_emberdragon_1ce35bc6.hwp",
-   "size": 9452798,
-   "sha256": "1ce35bc6e62899c327e0d55a6c374b12117f0e3ff860d87f6580a8eaaa2da705"
+   "package": "extra_emberdragon_ae78707d.hwp",
+   "size": 8257540,
+   "sha256": "ae78707d691811588f5146614c3abf1ebb7c9e7249a4bf5fc176cd667b70127c"
   },
   {
    "key": "ironhorndragon",
@@ -221,9 +221,9 @@
     "hold": 0.0,
     "killerLayers": true
    },
-   "package": "extra_ironhorndragon_3cee5060.hwp",
-   "size": 9494475,
-   "sha256": "3cee50600df94318c1792a7c1825d335d6e2d094c4ab22818f599122a11804c6"
+   "package": "extra_ironhorndragon_2f35ba43.hwp",
+   "size": 8082127,
+   "sha256": "2f35ba439ef0c01ed1a37036b7e0c4e4ce496b1d58f93603a16235069d5f39e0"
   },
   {
    "key": "serpentdragon",
@@ -245,9 +245,9 @@
     "hold": 0.0,
     "killerLayers": true
    },
-   "package": "extra_serpentdragon_150fa0e0.hwp",
-   "size": 8416732,
-   "sha256": "150fa0e09462469066384f8d9f0be7ead148441ae601650ed5b6e88abab42f46"
+   "package": "extra_serpentdragon_289a16cb.hwp",
+   "size": 6908035,
+   "sha256": "289a16cb0408befa4d288b1dbe35ac72a5deb6bbeaa415b0a1cbbf1530886f94"
   },
   {
    "key": "vampirebat",
@@ -267,9 +267,9 @@
     "hold": 0,
     "killerLayers": true
    },
-   "package": "extra_vampirebat_c4af73b5.hwp",
-   "size": 6301177,
-   "sha256": "c4af73b522083e21a17ffac3a3b353ce7a0b5aefdea0634f1db77d28804cd5a8"
+   "package": "extra_vampirebat_f7e000e0.hwp",
+   "size": 4749810,
+   "sha256": "f7e000e0510776f2f4251c8a6d6985b710c4b6017cc90824f70780fe20855dfb"
   },
   {
    "key": "feelingcutebluecat",
@@ -285,9 +285,9 @@
     "hold": 0,
     "killerLayers": true
    },
-   "package": "extra_feelingcutebluecat_082c7e1d.hwp",
-   "size": 2954477,
-   "sha256": "082c7e1d028022beddd11793b421321b7d20616feaf8ecb5a8a6a95e23c217f5"
+   "package": "extra_feelingcutebluecat_7d2b3b2b.hwp",
+   "size": 2451103,
+   "sha256": "7d2b3b2b7f0c84ae9886519744d6abc54cd31dcf23c8ff0ae482df280940e090"
   },
   {
    "key": "feelingcutepawprintcat",
@@ -303,9 +303,9 @@
     "hold": 0,
     "killerLayers": true
    },
-   "package": "extra_feelingcutepawprintcat_3e164842.hwp",
-   "size": 4208346,
-   "sha256": "3e164842137c9c5ded8a133721a2052fda580d81a3f99528dcbe2b5ebb792d96"
+   "package": "extra_feelingcutepawprintcat_0346906d.hwp",
+   "size": 3132640,
+   "sha256": "0346906d8eb66cd0610d225a5a01b76d4b86237feb41db94a2b121331739f0b2"
   },
   {
    "key": "feelingcuteoverallscat",
@@ -321,9 +321,9 @@
     "hold": 0.5,
     "killerLayers": true
    },
-   "package": "extra_feelingcuteoverallscat_55963532.hwp",
-   "size": 3727574,
-   "sha256": "55963532b6ab98309c802e4a7cce123365fe6bbbf2319511ed1924948d6aafe8"
+   "package": "extra_feelingcuteoverallscat_9c0706f0.hwp",
+   "size": 2660351,
+   "sha256": "9c0706f0f6c39bf713ad8121ff747400b3adcc373e39b04bd3d4c50f47f70825"
   },
   {
    "key": "theunknown",
@@ -339,9 +339,9 @@
     "hold": 0,
     "killerLayers": true
    },
-   "package": "extra_theunknown_a9c9e8d8.hwp",
-   "size": 5148768,
-   "sha256": "a9c9e8d8467f2b2fe52d1d543e58717de4561670bbdc47d2c2b0424ac04fb6d2"
+   "package": "extra_theunknown_47b59b12.hwp",
+   "size": 3644281,
+   "sha256": "47b59b129fbcc35d1c352946632f3ac1c2ad914c5f97b57d31689858c1a43267"
   }
  ]
 }
