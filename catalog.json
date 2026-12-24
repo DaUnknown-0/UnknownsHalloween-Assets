@@ -1,5 +1,5 @@
 {
- "tag": "v49",
+ "tag": "v50",
  "files": [
   {
    "name": "candy_eject.hwp",
@@ -213,14 +213,14 @@
   },
   {
    "name": "hats_hw_angel.hwp",
-   "size": 2512985,
-   "sha256": "968563ad6ecd22ab83c713f4a99add7bdc6e7ca89e9a4a49478cff67f856209a",
+   "size": 2565570,
+   "sha256": "f639a6eb9afdcb710bdbfd4a5b97669bebc444da1588a3f7d7417465e447cc22",
    "files": 58
   },
   {
    "name": "hats_hw_bvb.hwp",
-   "size": 1171248,
-   "sha256": "a01c90aac825ac20eaa9f52d99f1252638804f071af944c80422af8fc40b2ad4",
+   "size": 1230061,
+   "sha256": "db853265236e5136a3acd1c4b7c1c7cf601ef9ab94ec1e35931690747bfa1609",
    "files": 58
   },
   {
@@ -243,50 +243,50 @@
   },
   {
    "name": "hats_hw_freddy.hwp",
-   "size": 1640035,
-   "sha256": "cc8845539d7bd02975b263c3143038f50c3f2eeb50ebdf61bd066f4370c110f1",
+   "size": 1735771,
+   "sha256": "610ecb1b552a3fb87dfaa945755f07b6100a8a891019e20f5ec80827ad86f9a9",
    "files": 30
   },
   {
    "name": "hats_hw_ghostface.hwp",
-   "size": 1778288,
-   "sha256": "a6ba7151e7f8d24dcff07ab8bacbd9d39ed60c6b505cd744c86147776b378cb0",
+   "size": 1822056,
+   "sha256": "f8e5bcb0cb3138a9bb5faf199475573e760a95279a62711cde4c06cdc8f11513",
    "files": 58
   },
   {
    "name": "hats_hw_jason.hwp",
-   "size": 1224310,
-   "sha256": "a75d71b0541ec1ead0aec5fe1a16fa6bd5f083c92d21e24da2ed245fc430be3e",
+   "size": 1293424,
+   "sha256": "66fb3688a29a63f2b56ccd1b0bb55d4804b7623ca3836657c898f3698f2c9d60",
    "files": 30
   },
   {
    "name": "hats_hw_medusa.hwp",
-   "size": 3182469,
-   "sha256": "692c6aedab03fe792c0b98231d3b29c6af0344014ebd4b275765a03b0321c118",
+   "size": 2904491,
+   "sha256": "b384fc211624b999ca9bd48a8cfcea737136e48093089dc8622e7c965650f2d2",
    "files": 30
   },
   {
    "name": "hats_hw_predator.hwp",
-   "size": 2332864,
-   "sha256": "e86199cd5ae6651d695fe89c0b5d98e5eff1cf1329ed9fe4802a72f375fbdac2",
+   "size": 2433883,
+   "sha256": "ae3c4c77c3f0d410faa95062e13cd26e5b643fdcd31d5f48d600e1d6ff8334d5",
    "files": 58
   },
   {
    "name": "hats_hw_pumpkin.hwp",
-   "size": 1324949,
-   "sha256": "b530009d0b9b8e9d829928f37215fc48481355098f59dcf8c8d487302c49b318",
+   "size": 1468264,
+   "sha256": "2a409d0b36629b4daeec68c8f0275c844798489e712424a1627144badb6889a4",
    "files": 58
   },
   {
    "name": "hats_hw_reaper.hwp",
-   "size": 2808364,
-   "sha256": "699ab7ec03574f4b5c346edc88eb35d8ccff0c1bdf0ffe8a9c53e45adb26ae7e",
+   "size": 1073671,
+   "sha256": "63a4dc5f1b4bd81624b31cb281cca7420181ade9966ec357c6cc770a93acd302",
    "files": 30
   },
   {
    "name": "hats_hw_sadako.hwp",
-   "size": 2054165,
-   "sha256": "c87776c4c7ff59bb43629cecf3ee45f4e4eda9552822d0d621459e7785705e47",
+   "size": 2095517,
+   "sha256": "375e7fe46e623a58e1e0b108540d2b74932a7182f584661d728cbebadd5bd2c1",
    "files": 58
   },
   {
@@ -297,32 +297,32 @@
   },
   {
    "name": "hats_hw_spider.hwp",
-   "size": 3972125,
-   "sha256": "85e4ca7f1e27c1f0f96821ace003107665cdb8d932907e21182c3dc326780f43",
+   "size": 4076241,
+   "sha256": "0dff69765a84f2db7b44aadee1a43617f8e89d8e3491f7e7858a6a7c065d5e0b",
    "files": 114
   },
   {
    "name": "hats_hw_thing.hwp",
-   "size": 1641460,
-   "sha256": "0e24b9b79014d689fbcbb476babeeb6000c0ed176b06fce14cdc913617bf5977",
+   "size": 1725561,
+   "sha256": "f14579bc20034d7ae78e58f107e491677b4ee361a399e3485dc4a1db1d34e7cf",
    "files": 58
   },
   {
    "name": "hats_hw_vampire.hwp",
-   "size": 1287087,
-   "sha256": "a0b43ae92cf854e035fc8e6d51f48eeccc33c48826d552b07e886bca55d50148",
+   "size": 1192301,
+   "sha256": "c5c7ecbd15c5acb5476de527ccf4c701ec1bd2e1221d9b2c7d235460d4d43d90",
    "files": 58
   },
   {
    "name": "hats_hw_weepingangel.hwp",
-   "size": 3150038,
-   "sha256": "6f1e216c80bf61496093da11b6cfaebc3e8e7dcdb200b02d52ec39b28c10ba40",
+   "size": 3243751,
+   "sha256": "67294ac06750e024c395cca097e89b6eabf6ebca30e60d365eaaaf26d07d6f7a",
    "files": 66
   },
   {
    "name": "hats_hw_xenomorph.hwp",
-   "size": 2299820,
-   "sha256": "f6e3550cc9ef41cbe4d30eb5652831d04f65249a7795fbe44b375711580bb42d",
+   "size": 2359471,
+   "sha256": "484463db0f53bd5ddda56c13a9ad97442e6a08e623b28fdd25c61f3c9a3ee513",
    "files": 58
   },
   {
